@@ -1,0 +1,16 @@
+{
+  "projects": {
+    "DLMS-COSEM": {
+      "rel_path": "",
+      "name": "DLMS-COSEM",
+      "buildConfigs": {},
+      "twisterConfigs": {},
+      "confFiles": {
+        "config": [],
+        "extraConfig": [],
+        "overlay": [],
+        "extraOverlay": []
+      }
+    }
+  }
+}
